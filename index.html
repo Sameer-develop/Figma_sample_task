@@ -4,7 +4,104 @@
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1" />
   <title>Great crew of Startup Framework</title>
-  </head>
+  <style>
+    :root{
+      --ink:#1f2b6d;      /* heading color */
+      --role:#20caa8;     /* teal for role line */
+      --text:#7b879f;     /* description text */
+      --btn:#20caa8;      /* CTA button */
+      --btn-hover:#17b698;
+    }
+
+    * { box-sizing: border-box; }
+
+    body{
+      margin:0;
+      font-family: Arial, Helvetica, sans-serif;
+      background:#ffffff;
+      color:#0f172a;
+      text-align:center;
+    }
+
+    .wrap{
+      max-width:1080px;
+      margin:0 auto;
+      padding:48px 24px 56px;
+    }
+
+    h1{
+      margin:0 0 6px;
+      font-weight:800;
+      font-size:32px; /* close to screenshot */
+      color:var(--ink);
+      letter-spacing:.2px;
+    }
+
+    .grid{
+      margin:36px auto 28px;
+      display:grid;
+      grid-template-columns:repeat(3,1fr); /* exactly 3 per row */
+      gap:46px 48px; /* row gap, column gap */
+      justify-items:center;
+    }
+
+    .member{
+      max-width:240px;
+      text-align:center;
+    }
+
+    .photo{
+      width:140px;
+      height:140px;
+      object-fit:cover;
+      border-radius:10px; /* subtle rounded corners like screenshot */
+      display:block;
+      margin:0 auto 14px;
+    }
+
+    .name{
+      margin:0 0 6px;
+      font-weight:700;
+      font-size:16px;
+      color:#243b7a;
+    }
+
+    .role{
+      margin:0 0 12px;
+      font-weight:700;
+      font-size:11px;
+      letter-spacing:1.2px;
+      text-transform:uppercase;
+      color:var(--role);
+    }
+
+    .desc{
+      margin:0 auto;
+      max-width:230px;
+      font-size:13px;
+      line-height:1.6;
+      color:var(--text);
+    }
+
+    .cta{
+      display:inline-block;
+      margin-top:34px;
+      padding:12px 22px;
+      background:var(--btn);
+      color:#fff;
+      font-weight:700;
+      font-size:14px;
+      text-decoration:none;
+      border-radius:999px; /* pill */
+      transition:background .15s ease;
+    }
+    .cta:hover{ background:var(--btn-hover); }
+
+    /* Optional responsiveness similar to your layout intent */
+    @media (max-width:900px){ .grid{ grid-template-columns:repeat(2,1fr); } }
+    @media (max-width:560px){ .grid{ grid-template-columns:1fr; } }
+  </style>
+</head>
 <body>
   <main class="wrap">
     <h1>Great crew of Startup Framework</h1>
